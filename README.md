@@ -9,7 +9,7 @@ git clone --branch v0.6.0 https://github.com/storytold/filmcraft.git && cd filmc
 git apply ../filmcraft-ko-patch/patches/filmcraft-v0.6.0-ko.patch
 ```
 Then build as upstream documents (release builds embed fonts with `CRAFT_FONTS_DIR`).
-Unofficial Windows cross-build: see [artcraft-ko-toolkit](../artcraft-ko-toolkit).
+Unofficial Windows cross-build: see [artcraft-ko-toolkit](https://github.com/lubydubybubu/artcraft-ko-toolkit).
 
 ## What it changes
 Korean catalog based on storytold/filmcraft PR #963 (ko part, loeness), editing terms reworked (자르기 도구, 잔물결 삭제 …); Hangul system-font fallback (Malgun Gothic etc.); ko in settings validation and native menu.
